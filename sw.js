@@ -1,6 +1,6 @@
 /* Service worker: keeps the app shell (this wrapper page + icons) so the app opens instantly.
    The dashboard itself (Google Apps Script) always comes from the network, never from this cache. */
-const CACHE = 'crewhub-shell-v1';
+const CACHE = 'crewhub-shell-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-192.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

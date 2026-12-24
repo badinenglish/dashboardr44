@@ -1,7 +1,7 @@
 {
-  "name": "Dashboard R44 - Crew Hub",
-  "short_name": "Crew Hub",
-  "description": "Dashboard absensi, penjualan, payroll, rating, dan jadwal PKL R44.",
+  "name": "HR Hub",
+  "short_name": "HR Hub",
+  "description": "HR Hub: dashboard absensi, penjualan, payroll, rating, dan jadwal PKL R44.",
   "id": "/",
   "start_url": "./index.html",
   "scope": "./",
